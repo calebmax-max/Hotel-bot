@@ -1,6 +1,6 @@
 "Keywords","Utterance","Response"
 "rooms, accommodation, stay","what rooms do you have, room types, suite options","We offer elegant rooms and suites with premium bedding, city views, and easy online booking through our Rooms page."
-"booking, reserve, reservation","how do i book a room, book a stay, reserve a room","Use our Quick Booking panel on the home page or visit /rooms to select your check-in, check-out dates, and guest count."
+"booking, book,  reserve, reservation","how do i book a room, book a stay, reserve a room","Use our Quick Booking panel on the home page or visit /rooms to select your check-in, check-out dates, and guest count."
 "dining, food, restaurant","what is on the menu, dining options, order food","Explore our Dining page for chef specials, signature dishes, and fresh restaurant meals available for delivery or pickup."
 "events, meetings, celebration","host an event, book a meeting room, event inquiry","We provide elegant spaces for business meetings, family celebrations, and private dinners—visit /events to submit your inquiry."
 "contact, location, phone, email","how can i contact you, where are you located, phone number","Elite Hotels is in Westlands, Nairobi. Call +254 700 123 456 or email reservations@elitehotels.com for help."
@@ -102,3 +102,4 @@
 "booking support, current offer, hotel deal","do you have current deals, booking support","Check online promotions or reach out via Contact Us for current hotel deals and booking assistance."
 "hotel amenities list, facilities list, services list","what facilities does the hotel have, services offered","Our hotel features rooms, dining, events, guest support, and business-friendly amenities. See the website for details."
 "booking confirmation resend, confirmation email missing, email resend","i need my booking confirmation resent","Contact our reservations team through the website and we will resend your booking confirmation email."
+"hello, hi, greet","hello, hi, hey, greetings",Hello! I am your Hotel assistant. How can I help you today?
